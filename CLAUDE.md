@@ -102,12 +102,36 @@ Results are cached as a WP transient for 24 hours (`washpdx_google_reviews` key)
 
 ## Git Workflow
 
-Every meaningful change should be committed and pushed:
-
-```bash
-git add <files>
-git commit -m "short description of change"
-git push
-```
+**Commit and push frequently** — after every meaningful unit of work, not just at the end of a session. This ensures no progress is ever lost and the GitHub history is always an accurate record of the project state.
 
 Remote: `https://github.com/gcagann/wash-pdx`
+
+### When to commit
+
+- After creating or completing any new file or template
+- After a meaningful CSS/JS change (new component, layout fix, etc.)
+- After any business data update (phone, services, areas)
+- After fixing a bug
+- Before starting a risky or wide-reaching change (so there's a clean revert point)
+
+### Commit message format
+
+Use a short imperative subject line, optionally followed by a blank line and bullet details for larger changes:
+
+```
+Add FAQ accordion to service page template
+
+- Store FAQs as _faqs post meta (JSON array)
+- Render FAQPage JSON-LD schema when FAQs present
+- JS toggle handled by initFaqAccordion() in main.js
+```
+
+### Commands
+
+```bash
+git add <specific-files>          # stage only what changed
+git commit -m "Your message"      # clean, descriptive message
+git push                          # push immediately after every commit
+git log --oneline -10             # review recent history
+git diff                          # review unstaged changes before committing
+```
