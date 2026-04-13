@@ -1,0 +1,31 @@
+# WordPress / PHP
+*.log
+*.cache
+wp-config.php
+wp-content/uploads/
+wp-content/cache/
+wp-content/backup*/
+wp-content/debug.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node / Build tools (if added later)
+node_modules/
+npm-debug.log
+yarn-error.log
+dist/
+.env
+
+# Composer (if added later)
+vendor/
+composer.lock

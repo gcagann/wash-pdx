@@ -1,0 +1,16 @@
+/*
+Theme Name: Wash PDX
+Theme URI: https://washpdx.com
+Author: Wash PDX
+Author URI: https://washpdx.com
+Description: Custom WordPress theme for Wash PDX — Portland's top-rated pressure washing, roof cleaning, moss removal, and gutter cleaning company serving the Portland Oregon Metro area.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.5
+Requires PHP: 8.0
+License: Proprietary
+Text Domain: wash-pdx
+Tags: pressure-washing, local-business, seo-optimized, lead-generation
+*/
+
+/* All styles are loaded via assets/css/main.css — this file is the WP theme header only */
